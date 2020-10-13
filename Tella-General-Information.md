@@ -1,6 +1,6 @@
 Welcome to the Tella-Android!
 
-Developer meetings are held monthly. 
-Our first developer meeting will be held October 14th
+Community developer meetings are held monthly. 
+Our first community developer meeting will be held October 14th
 
  
