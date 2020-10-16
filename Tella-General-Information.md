@@ -6,9 +6,11 @@ You can get involved by contributing to any of the Tella repositories or by simp
 ***
 
 ### Community Development 
-Tella Community meetings are held monthly. Our first community developer meeting will be held on October 22th at 7 AM PST. [Add event to calendar](http://evt.mx/QDDm5omU).
+Tella Community meetings are held monthly. Our first community developer meeting will be held on **October 22th at 7 AM PST** at this zoom meeting: https://us02web.zoom.us/j/89895144942. 
+
+Add event to calendar](http://evt.mx/QDDm5omU).
 
 
 ### Contact Us
-You can message using [chat](https://chat.wearehorizontal.org/tella/messages/).
+You can message [by chat on Mattermost](https://chat.wearehorizontal.org/tella/messages/), by email at contact@wearehorizontal.org, or [on Twitter](https://twitter.com/Tella_app).
  
